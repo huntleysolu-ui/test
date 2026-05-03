@@ -1,0 +1,8 @@
+.env
+sessions/
+config/proxies.txt
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.mypy_cache/

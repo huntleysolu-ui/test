@@ -1,0 +1,50 @@
+keywords:
+  - "Prismatic Evolutions"
+  - "Elite Trainer Box"
+  - "Scarlet Violet"
+  - "Booster Bundle"
+
+sites:
+  pokemon_center:
+    enabled: true
+    base_url: "https://www.pokemoncenter.com"
+    search_url: "https://www.pokemoncenter.com/en-us/search?q={keyword}"
+    poll_interval_seconds: 45
+    max_price_usd: 60.00
+  walmart:
+    enabled: true
+    base_url: "https://www.walmart.com"
+    search_url: "https://www.walmart.com/search?q={keyword}"
+    poll_interval_seconds: 20
+    max_price_usd: 55.00
+  bestbuy:
+    enabled: true
+    base_url: "https://www.bestbuy.com"
+    search_url: "https://www.bestbuy.com/site/searchpage.jsp?st={keyword}"
+    poll_interval_seconds: 30
+    max_price_usd: 55.00
+  gamestop:
+    enabled: true
+    base_url: "https://www.gamestop.com"
+    search_url: "https://www.gamestop.com/search#q={keyword}&t=product"
+    poll_interval_seconds: 30
+    max_price_usd: 55.00
+
+browser:
+  headless: true
+  slow_mo_ms: 0
+  default_timeout_ms: 30000
+
+behavior:
+  min_delay_seconds: 1.5
+  max_delay_seconds: 4.0
+  max_consecutive_errors: 5
+
+proxy:
+  enabled: false
+  file: "config/proxies.txt"
+
+notifications:
+  console_level: "INFO"
+  discord_enabled: true
+  discord_rate_limit_seconds: 5
